@@ -1,0 +1,2217 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- ========== SEO 基础元标签 ========== -->
+    <title>证件照打印 生活照打印 在线接单 – 阿妹证件照</title>
+    <meta name="description" content="阿妹证件照提供专业证件照/生活照打印精修服务，闲鱼口碑店铺，微信快速下单，支持全国邮寄。满20包邮，当天出图。">
+    <meta name="keywords" content="证件照打印,生活照打印,证件照精修,照片打印,网上打印照片,阿妹证件照">
+    <meta name="author" content="证件照制作人阿妹">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://amei-photo.com">
+    
+    <!-- ========== Open Graph 社交分享标签 ========== -->
+    <meta property="og:title" content="阿妹证件照·生活照打印 | 专业接单">
+    <meta property="og:description" content="专业证件照/生活照打印精修服务，闲鱼口碑店铺，微信快速下单，满20包邮，当天出图">
+    <meta property="og:image" content="https://picsum.photos/1200/630?random=cover">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://amei-photo.com">
+    <meta property="og:site_name" content="阿妹证件照">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="阿妹证件照·生活照打印 | 专业接单">
+    <meta name="twitter:description" content="专业证件照/生活照打印精修服务">
+    
+    <!-- ========== 图标 ========== -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📷</text></svg>">
+    
+    <!-- ========== Font Awesome 图标库 ========== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- ========== 内联关键 CSS ========== -->
+    <style>
+        /* ===== CSS 变量 ===== */
+        :root {
+            --primary: #E8D1FF;
+            --primary-dark: #D4B8E8;
+            --secondary: #F0F4F8;
+            --accent: #9B7ED9;
+            --text-dark: #2D3748;
+            --text-light: #718096;
+            --white: #FFFFFF;
+            --shadow: 0 4px 20px rgba(155, 126, 217, 0.15);
+            --shadow-lg: 0 10px 40px rgba(155, 126, 217, 0.2);
+            --radius: 16px;
+            --radius-sm: 8px;
+            --transition: all 0.3s ease;
+        }
+
+        /* ===== 基础重置 ===== */
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+            line-height: 1.7;
+            color: var(--text-dark);
+            background: linear-gradient(135deg, var(--white) 0%, var(--secondary) 100%);
+            min-height: 100vh;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        a:hover {
+            color: var(--primary-dark);
+        }
+
+        /* ===== 容器 ===== */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* ===== 区块通用样式 ===== */
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h2 {
+            font-size: 2.2rem;
+            color: var(--text-dark);
+            margin-bottom: 12px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            border-radius: 2px;
+        }
+
+        .section-title p {
+            color: var(--text-light);
+            font-size: 1.1rem;
+            margin-top: 16px;
+        }
+
+        /* ===== 顶部导航栏 ===== */
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: var(--text-dark);
+        }
+
+        .nav-logo i {
+            color: var(--accent);
+            font-size: 1.5rem;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-dark);
+            font-weight: 500;
+            padding: 8px 0;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent);
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-cta {
+            background: linear-gradient(135deg, var(--accent), var(--primary-dark));
+            color: var(--white) !important;
+            padding: 10px 24px !important;
+            border-radius: 25px;
+            font-weight: 600;
+        }
+
+        .nav-cta::after {
+            display: none !important;
+        }
+
+        .nav-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(155, 126, 217, 0.4);
+        }
+
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--text-dark);
+            cursor: pointer;
+        }
+
+        /* ===== Hero 区域 ===== */
+        #hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, var(--white) 0%, var(--secondary) 50%, var(--primary) 100%);
+            padding-top: 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        #hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(232, 209, 255, 0.3) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .hero-text h1 {
+            font-size: 2.8rem;
+            line-height: 1.3;
+            margin-bottom: 20px;
+            color: var(--text-dark);
+        }
+
+        .hero-text h1 span {
+            background: linear-gradient(135deg, var(--accent), #7B5DBD);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-text p {
+            font-size: 1.2rem;
+            color: var(--text-light);
+            margin-bottom: 30px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 14px 28px;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            border: none;
+            transition: var(--transition);
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--accent), var(--primary-dark));
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+            color: var(--white);
+        }
+
+        .btn-secondary {
+            background: var(--white);
+            color: var(--text-dark);
+            border: 2px solid var(--primary);
+        }
+
+        .btn-secondary:hover {
+            background: var(--primary);
+            color: var(--text-dark);
+        }
+
+        .hero-avatar {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .avatar-container {
+            width: 280px;
+            height: 280px;
+            border-radius: 50%;
+            padding: 6px;
+            background: linear-gradient(135deg, var(--accent), var(--primary));
+            box-shadow: var(--shadow-lg);
+            margin-bottom: 24px;
+        }
+
+        .avatar-inner {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            background: var(--secondary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .avatar-inner i {
+            font-size: 8rem;
+            color: var(--accent);
+        }
+
+        .avatar-inner img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .hero-avatar .brand-name {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 8px;
+        }
+
+        .hero-avatar .brand-desc {
+            color: var(--text-light);
+            font-size: 1rem;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 40px;
+            margin-top: 30px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(155, 126, 217, 0.2);
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--accent);
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+
+        /* ===== 服务项目区 ===== */
+        #services {
+            background: var(--white);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: linear-gradient(135deg, var(--secondary) 0%, var(--white) 100%);
+            border-radius: var(--radius);
+            padding: 35px 30px;
+            text-align: center;
+            border: 1px solid rgba(232, 209, 255, 0.5);
+            transition: var(--transition);
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--primary);
+        }
+
+        .service-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+        }
+
+        .service-icon i {
+            font-size: 2rem;
+            color: var(--white);
+        }
+
+        .service-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 12px;
+            color: var(--text-dark);
+        }
+
+        .service-card p {
+            color: var(--text-light);
+            margin-bottom: 15px;
+            font-size: 0.95rem;
+        }
+
+        .service-price {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--accent);
+        }
+
+        .service-note {
+            font-size: 0.85rem;
+            color: var(--text-light);
+            margin-top: 8px;
+        }
+
+        /* ===== 作品展示区 ===== */
+        #portfolio {
+            background: var(--secondary);
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .portfolio-item {
+            position: relative;
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            aspect-ratio: 4/3;
+            background: var(--white);
+        }
+
+        .portfolio-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .portfolio-item:hover img {
+            transform: scale(1.08);
+        }
+
+        .portfolio-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 20px;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+            color: var(--white);
+            transform: translateY(100%);
+            transition: var(--transition);
+        }
+
+        .portfolio-item:hover .portfolio-overlay {
+            transform: translateY(0);
+        }
+
+        .portfolio-overlay h4 {
+            font-size: 1rem;
+            margin-bottom: 5px;
+        }
+
+        .portfolio-overlay p {
+            font-size: 0.85rem;
+            opacity: 0.9;
+        }
+
+        /* ===== 服务流程区 ===== */
+        #process {
+            background: var(--white);
+        }
+
+        .process-timeline {
+            display: flex;
+            justify-content: space-between;
+            position: relative;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .process-timeline::before {
+            content: '';
+            position: absolute;
+            top: 45px;
+            left: 10%;
+            right: 10%;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary), var(--accent), var(--primary));
+            border-radius: 2px;
+        }
+
+        .process-step {
+            flex: 1;
+            min-width: 200px;
+            text-align: center;
+            position: relative;
+        }
+
+        .step-number {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--accent), var(--primary-dark));
+            color: var(--white);
+            font-size: 2rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            position: relative;
+            z-index: 1;
+            box-shadow: var(--shadow);
+        }
+
+        .process-step h3 {
+            font-size: 1.15rem;
+            margin-bottom: 10px;
+            color: var(--text-dark);
+        }
+
+        .process-step p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+            max-width: 200px;
+            margin: 0 auto;
+        }
+
+        /* ===== 新闻动态区 ===== */
+        #news {
+            background: linear-gradient(135deg, var(--secondary) 0%, var(--white) 100%);
+        }
+
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .news-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .news-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .news-card.featured {
+            grid-column: 1 / -1;
+            flex-direction: row;
+        }
+
+        .news-image {
+            width: 100%;
+            height: 200px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .news-card.featured .news-image {
+            width: 45%;
+            height: auto;
+            min-height: 280px;
+        }
+
+        .news-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .news-card:hover .news-image img {
+            transform: scale(1.08);
+        }
+
+        .news-badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: var(--white);
+        }
+
+        .news-badge.activity {
+            background: linear-gradient(135deg, #FF6B6B, #FF8E8E);
+        }
+
+        .news-badge.notice {
+            background: linear-gradient(135deg, var(--accent), var(--primary-dark));
+        }
+
+        .news-badge.tips {
+            background: linear-gradient(135deg, #07C160, #06AD56);
+        }
+
+        .news-badge.promotion {
+            background: linear-gradient(135deg, #FF9500, #FFAA33);
+        }
+
+        .news-content {
+            padding: 25px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .news-card.featured .news-content {
+            padding: 35px;
+            justify-content: center;
+        }
+
+        .news-date {
+            font-size: 0.85rem;
+            color: var(--text-light);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .news-date i {
+            font-size: 0.9rem;
+        }
+
+        .news-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 12px;
+            line-height: 1.4;
+            transition: var(--transition);
+        }
+
+        .news-card.featured .news-title {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        .news-card:hover .news-title {
+            color: var(--accent);
+        }
+
+        .news-excerpt {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            line-height: 1.7;
+            flex: 1;
+        }
+
+        .news-footer {
+            margin-top: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .news-tag {
+            display: inline-block;
+            padding: 4px 12px;
+            background: var(--secondary);
+            color: var(--accent);
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        .news-read-more {
+            font-size: 0.9rem;
+            color: var(--accent);
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            transition: var(--transition);
+        }
+
+        .news-card:hover .news-read-more {
+            gap: 10px;
+        }
+
+        /* ===== 联系下单区 ===== */
+        #contact {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+        }
+
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .contact-info h3 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: var(--text-dark);
+        }
+
+        .contact-info p {
+            color: var(--text-light);
+            margin-bottom: 30px;
+            font-size: 1.05rem;
+        }
+
+        .contact-methods {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .contact-method {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            background: var(--white);
+            padding: 18px 24px;
+            border-radius: var(--radius-sm);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .contact-method:hover {
+            transform: translateX(8px);
+        }
+
+        .contact-method i {
+            font-size: 1.5rem;
+            color: var(--accent);
+            width: 40px;
+            text-align: center;
+        }
+
+        .contact-method .method-text {
+            flex: 1;
+        }
+
+        .contact-method .method-label {
+            font-size: 0.85rem;
+            color: var(--text-light);
+        }
+
+        .contact-method .method-value {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .contact-qr {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 40px;
+            text-align: center;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .contact-qr h4 {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            color: var(--text-dark);
+        }
+
+        .qr-placeholder {
+            width: 200px;
+            height: 200px;
+            background: var(--secondary);
+            margin: 0 auto 20px;
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px dashed var(--primary);
+        }
+
+        .qr-placeholder i {
+            font-size: 4rem;
+            color: var(--accent);
+        }
+
+        .contact-qr .tip {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            margin-top: 15px;
+        }
+
+        .contact-qr .discount {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--accent), var(--primary-dark));
+            color: var(--white);
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-top: 15px;
+        }
+
+        /* ===== 小红书引流模块 ===== */
+        #xiaohongshu {
+            background: var(--white);
+        }
+
+        .xiaohongshu-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .xhs-info h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: var(--text-dark);
+        }
+
+        .xhs-info p {
+            color: var(--text-light);
+            margin-bottom: 20px;
+            font-size: 1.05rem;
+        }
+
+        .xhs-features {
+            list-style: none;
+            margin-bottom: 30px;
+        }
+
+        .xhs-features li {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 15px;
+            font-size: 1rem;
+        }
+
+        .xhs-features li i {
+            color: #FF6B6B;
+            font-size: 1.2rem;
+        }
+
+        .xhs-qr {
+            background: linear-gradient(135deg, #FFF5F5, #FFEEEE);
+            border-radius: var(--radius);
+            padding: 40px;
+            text-align: center;
+            border: 2px solid rgba(255, 107, 107, 0.2);
+        }
+
+        .xhs-qr h4 {
+            color: #FF6B6B;
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+
+        .xhs-qr .xhs-handle {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 20px;
+        }
+
+        .xhs-qr-placeholder {
+            width: 180px;
+            height: 180px;
+            background: var(--white);
+            margin: 0 auto 20px;
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        .xhs-qr-placeholder i {
+            font-size: 4rem;
+            color: #FF6B6B;
+        }
+
+        .xhs-qr .福利 {
+            background: linear-gradient(135deg, #FF6B6B, #FF8E8E);
+            color: var(--white);
+            padding: 10px 24px;
+            border-radius: 20px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+        }
+
+        /* ===== 页脚 ===== */
+        footer {
+            background: var(--text-dark);
+            color: var(--white);
+            padding: 50px 0 30px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-section h4 {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            color: var(--primary);
+        }
+
+        .footer-section p,
+        .footer-section li {
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 10px;
+            font-size: 0.95rem;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section a {
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .footer-section a:hover {
+            color: var(--primary);
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .footer-social a {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+
+        .footer-social a:hover {
+            background: var(--accent);
+            color: var(--white);
+        }
+
+        .footer-social i {
+            font-size: 1.2rem;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .footer-bottom p {
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.9rem;
+        }
+
+        .footer-bottom .privacy {
+            color: rgba(255, 255, 255, 0.7);
+            margin-top: 10px;
+            font-size: 0.85rem;
+        }
+
+        /* ===== AI 聊天助手 ===== */
+        .ai-chat-widget {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 9999;
+        }
+
+        .chat-toggle-btn {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--accent), var(--primary-dark));
+            border: none;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: var(--shadow-lg);
+            transition: var(--transition);
+        }
+
+        .chat-toggle-btn:hover {
+            transform: scale(1.1);
+        }
+
+        .chat-toggle-btn i {
+            font-size: 1.5rem;
+            color: var(--white);
+        }
+
+        .chat-toggle-btn .fa-times {
+            display: none;
+        }
+
+        .chat-toggle-btn.active .fa-comments {
+            display: none;
+        }
+
+        .chat-toggle-btn.active .fa-times {
+            display: block;
+        }
+
+        .chat-window {
+            position: absolute;
+            bottom: 75px;
+            right: 0;
+            width: 380px;
+            max-width: calc(100vw - 40px);
+            height: 520px;
+            max-height: calc(100vh - 120px);
+            background: var(--white);
+            border-radius: var(--radius);
+            box-shadow: 0 10px 50px rgba(0, 0, 0, 0.2);
+            display: none;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .chat-window.open {
+            display: flex;
+            animation: slideUp 0.3s ease;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .chat-header {
+            background: linear-gradient(135deg, var(--accent), var(--primary-dark));
+            color: var(--white);
+            padding: 18px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .chat-header-info {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .chat-header-info i {
+            font-size: 1.3rem;
+        }
+
+        .chat-header-info h4 {
+            font-size: 1rem;
+            font-weight: 600;
+        }
+
+        .chat-header-info span {
+            font-size: 0.8rem;
+            opacity: 0.9;
+        }
+
+        .chat-minimize {
+            background: none;
+            border: none;
+            color: var(--white);
+            font-size: 1.2rem;
+            cursor: pointer;
+            opacity: 0.8;
+            transition: var(--transition);
+        }
+
+        .chat-minimize:hover {
+            opacity: 1;
+        }
+
+        .chat-messages {
+            flex: 1;
+            overflow-y: auto;
+            padding: 20px;
+            background: var(--secondary);
+        }
+
+        .message {
+            margin-bottom: 15px;
+            display: flex;
+            gap: 10px;
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .message.bot {
+            justify-content: flex-start;
+        }
+
+        .message.user {
+            justify-content: flex-end;
+        }
+
+        .message-avatar {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--accent), var(--primary));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .message-avatar i {
+            font-size: 0.9rem;
+            color: var(--white);
+        }
+
+        .message.user .message-avatar {
+            background: var(--secondary);
+            border: 1px solid var(--primary);
+        }
+
+        .message.user .message-avatar i {
+            color: var(--accent);
+        }
+
+        .message-content {
+            max-width: 75%;
+            padding: 12px 16px;
+            border-radius: 16px;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        .message.bot .message-content {
+            background: var(--white);
+            color: var(--text-dark);
+            border-bottom-left-radius: 4px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+        }
+
+        .message.user .message-content {
+            background: linear-gradient(135deg, var(--accent), var(--primary-dark));
+            color: var(--white);
+            border-bottom-right-radius: 4px;
+        }
+
+        .typing-indicator {
+            display: flex;
+            gap: 4px;
+            padding: 12px 16px;
+            background: var(--white);
+            border-radius: 16px;
+            width: fit-content;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+        }
+
+        .typing-indicator span {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--accent);
+            animation: bounce 1.4s infinite ease-in-out;
+        }
+
+        .typing-indicator span:nth-child(1) { animation-delay: -0.32s; }
+        .typing-indicator span:nth-child(2) { animation-delay: -0.16s; }
+
+        @keyframes bounce {
+            0%, 80%, 100% { transform: scale(0); }
+            40% { transform: scale(1); }
+        }
+
+        .chat-input-area {
+            padding: 15px;
+            background: var(--white);
+            border-top: 1px solid var(--secondary);
+        }
+
+        .chat-input-wrapper {
+            display: flex;
+            gap: 10px;
+            align-items: flex-end;
+        }
+
+        .chat-input {
+            flex: 1;
+            padding: 12px 16px;
+            border: 2px solid var(--secondary);
+            border-radius: 25px;
+            font-size: 0.95rem;
+            outline: none;
+            transition: var(--transition);
+        }
+
+        .chat-input:focus {
+            border-color: var(--accent);
+        }
+
+        .chat-send-btn {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--accent), var(--primary-dark));
+            border: none;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+
+        .chat-send-btn:hover {
+            transform: scale(1.05);
+        }
+
+        .chat-send-btn i {
+            color: var(--white);
+            font-size: 1rem;
+        }
+
+        .copy-wechat-btn {
+            display: block;
+            width: calc(100% - 30px);
+            margin: 10px 15px 0;
+            padding: 10px;
+            background: linear-gradient(135deg, #07C160, #06AD56);
+            color: var(--white);
+            border: none;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .copy-wechat-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(7, 193, 96, 0.4);
+        }
+
+        .copy-wechat-btn i {
+            margin-right: 6px;
+        }
+
+        .copy-success {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: rgba(0, 0, 0, 0.8);
+            color: var(--white);
+            padding: 15px 30px;
+            border-radius: 10px;
+            font-size: 1rem;
+            z-index: 10001;
+            animation: fadeInOut 2s ease forwards;
+        }
+
+        @keyframes fadeInOut {
+            0% { opacity: 0; transform: translate(-50%, -50%) scale(0.9); }
+            15% { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+            85% { opacity: 1; }
+            100% { opacity: 0; }
+        }
+
+        /* ===== 响应式设计 ===== */
+        @media (max-width: 1024px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-avatar {
+                order: -1;
+            }
+
+            .hero-stats {
+                justify-content: center;
+            }
+
+            .contact-content,
+            .xiaohongshu-content {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-qr {
+                max-width: 400px;
+                margin: 0 auto;
+            }
+
+            .news-card.featured {
+                flex-direction: column;
+            }
+
+            .news-card.featured .news-image {
+                width: 100%;
+                min-height: 200px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            section {
+                padding: 60px 0;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: var(--white);
+                flex-direction: column;
+                padding: 20px;
+                gap: 15px;
+                box-shadow: var(--shadow);
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .hero-text h1 {
+                font-size: 2rem;
+            }
+
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+
+            .avatar-container {
+                width: 200px;
+                height: 200px;
+            }
+
+            .process-timeline {
+                flex-direction: column;
+                gap: 40px;
+            }
+
+            .process-timeline::before {
+                display: none;
+            }
+
+            .chat-window {
+                width: calc(100vw - 40px);
+                height: calc(100vh - 150px);
+                right: -10px;
+            }
+
+            .ai-chat-widget {
+                bottom: 20px;
+                right: 20px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-text h1 {
+                font-size: 1.7rem;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .hero-stats {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .services-grid,
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- ========== 结构化数据 (JSON-LD) ========== -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "阿妹证件照",
+        "description": "专业证件照/生活照打印精修服务，闲鱼口碑店铺，微信快速下单，支持全国邮寄",
+        "image": "https://picsum.photos/400/400?random=logo",
+        "url": "https://amei-photo.com",
+        "telephone": "amei_photo",
+        "priceRange": "$$",
+        "address": {
+            "@type": "PostalAddress",
+            "addressRegion": "全国",
+            "addressCountry": "CN"
+        },
+        "areaServed": "全国",
+        "serviceType": ["证件照打印", "生活照打印", "照片精修", "底色替换"],
+        "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+            "opens": "09:00",
+            "closes": "22:00"
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "500"
+        },
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "打印服务",
+            "itemListElement": [
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "证件照打印",
+                        "description": "8张/版，含轻度精修"
+                    },
+                    "price": "9.9",
+                    "priceCurrency": "CNY"
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "6寸/7寸生活照打印",
+                        "description": "普通纸/绒面/光面可选"
+                    },
+                    "price": "3",
+                    "priceCurrency": "CNY"
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "A4生活照打印",
+                        "description": "高品质输出"
+                    },
+                    "price": "5",
+                    "priceCurrency": "CNY"
+                }
+            ]
+        }
+    }
+    </script>
+
+    <!-- ========== 顶部导航栏 ========== -->
+    <header id="header">
+        <nav aria-label="主导航">
+            <a href="#" class="nav-logo" aria-label="阿妹证件照首页">
+                <i class="fas fa-camera" aria-hidden="true"></i>
+                <span>阿妹证件照</span>
+            </a>
+            <button class="menu-toggle" aria-label="菜单" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links" role="menubar">
+                <li role="none"><a href="#services" role="menuitem">服务项目</a></li>
+                <li role="none"><a href="#portfolio" role="menuitem">作品展示</a></li>
+                <li role="none"><a href="#process" role="menuitem">服务流程</a></li>
+                <li role="none"><a href="#news" role="menuitem">新闻动态</a></li>
+                <li role="none"><a href="#xiaohongshu" role="menuitem">小红书</a></li>
+                <li role="none"><a href="#contact" role="menuitem">联系我们</a></li>
+                <li role="none">
+                    <a href="#contact" class="nav-cta" role="menuitem">
+                        <i class="fab fa-weixin" aria-hidden="true"></i> 立即下单
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ========== Hero 区域 ========== -->
+        <section id="hero" aria-label="介绍区域">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1>专业打印，用心修图<br><span>— 你的证件照专家阿妹</span></h1>
+                        <p>提供证件照、生活照专业打印精修服务，闲鱼口碑店铺，微信快速下单，满20元包邮，当天出图！</p>
+                        <div class="hero-buttons">
+                            <a href="#contact" class="btn btn-primary">
+                                <i class="fab fa-weixin" aria-hidden="true"></i> 添加微信下单
+                            </a>
+                            <a href="#services" class="btn btn-secondary">
+                                <i class="fas fa-images" aria-hidden="true"></i> 查看服务详情
+                            </a>
+                        </div>
+                    </div>
+                    <div class="hero-avatar">
+                        <div class="avatar-container">
+                            <div class="avatar-inner">
+                                <i class="fas fa-user-circle" aria-label="用户头像占位符"></i>
+                            </div>
+                        </div>
+                        <div class="brand-name">证件照制作人阿妹</div>
+                        <div class="brand-desc">
+                            <i class="fab fa-xianyu" aria-hidden="true" style="color: #FF6B00;"></i>
+                            <a href="#" target="_blank" rel="noopener" style="color: #FF6B00; font-weight: 600;">闲鱼同名：证件照制作人阿妹</a>
+                        </div>
+                        <div class="hero-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">500+</div>
+                                <div class="stat-label">累计好评</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">4.9</div>
+                                <div class="stat-label">平均评分</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">24h</div>
+                                <div class="stat-label">快速出图</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 服务项目区 ========== -->
+        <section id="services" aria-label="服务项目">
+            <div class="container">
+                <div class="section-title">
+                    <h2>服务项目</h2>
+                    <p>多种规格可选，满足你的不同需求</p>
+                </div>
+                <div class="services-grid">
+                    <article class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-id-card" aria-hidden="true"></i>
+                        </div>
+                        <h3>证件照打印</h3>
+                        <p>标准一寸/二寸照片，8张/版，含轻度美颜精修</p>
+                        <div class="service-price">¥9.9/版</div>
+                        <p class="service-note">加急+5元，当天出电子版</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-portrait" aria-hidden="true"></i>
+                        </div>
+                        <h3>证件照精修</h3>
+                        <p>换底色、服装替换、面容优化，精致处理</p>
+                        <div class="service-price">¥15起</div>
+                        <p class="service-note">支持红/蓝/白底互转</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-image" aria-hidden="true"></i>
+                        </div>
+                        <h3>生活照打印</h3>
+                        <p>6寸/7寸/A4多规格，绒面/光面任选</p>
+                        <div class="service-price">¥3-5/张</div>
+                        <p class="service-note">量大优惠，私信详谈</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-gift" aria-hidden="true"></i>
+                        </div>
+                        <h3>套餐优惠</h3>
+                        <p>证件照+生活照组合，限时折扣</p>
+                        <div class="service-price">满¥20包邮</div>
+                        <p class="service-note">添加微信咨询更多优惠</p>
+                    </article>
+                </div>
+                <p style="text-align: center; margin-top: 30px; color: var(--text-light); font-size: 0.95rem;">
+                    <i class="fas fa-info-circle" aria-hidden="true"></i>
+                    支持各种底色/服装替换，私信沟通细节
+                </p>
+            </div>
+        </section>
+
+        <!-- ========== 作品展示区 ========== -->
+        <section id="portfolio" aria-label="作品展示">
+            <div class="container">
+                <div class="section-title">
+                    <h2>作品展示</h2>
+                    <p>真实客户反馈，口碑见证品质</p>
+                </div>
+                <div class="portfolio-grid">
+                    <figure class="portfolio-item">
+                        <img src="https://picsum.photos/400/300?random=1" alt="证件照精修示例1 - 蓝底证件照" loading="lazy">
+                        <figcaption class="portfolio-overlay">
+                            <h4>蓝底证件照</h4>
+                            <p>轻度精修，自然美感</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="portfolio-item">
+                        <img src="https://picsum.photos/400/300?random=2" alt="证件照精修示例2 - 白底证件照" loading="lazy">
+                        <figcaption class="portfolio-overlay">
+                            <h4>白底证件照</h4>
+                            <p>证件照/签证通用</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="portfolio-item">
+                        <img src="https://picsum.photos/400/300?random=3" alt="证件照精修示例3 - 红底证件照" loading="lazy">
+                        <figcaption class="portfolio-overlay">
+                            <h4>红底证件照</h4>
+                            <p>结婚登记/医保卡适用</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="portfolio-item">
+                        <img src="https://picsum.photos/400/300?random=4" alt="生活照打印示例1 - 艺术照风格" loading="lazy">
+                        <figcaption class="portfolio-overlay">
+                            <h4>艺术照风格</h4>
+                            <p>高品质A4打印</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="portfolio-item">
+                        <img src="https://picsum.photos/400/300?random=5" alt="生活照打印示例2 - 家庭合照" loading="lazy">
+                        <figcaption class="portfolio-overlay">
+                            <h4>家庭合照</h4>
+                            <p>6寸绒面精美输出</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="portfolio-item">
+                        <img src="https://picsum.photos/400/300?random=6" alt="生活照打印示例3 - 旅行纪念照" loading="lazy">
+                        <figcaption class="portfolio-overlay">
+                            <h4>旅行纪念照</h4>
+                            <p>7寸光面珍藏版</p>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 服务流程区 ========== -->
+        <section id="process" aria-label="服务流程">
+            <div class="container">
+                <div class="section-title">
+                    <h2>服务流程</h2>
+                    <p>简单四步，轻松完成你的照片需求</p>
+                </div>
+                <div class="process-timeline">
+                    <div class="process-step">
+                        <div class="step-number">1</div>
+                        <h3>联系阿妹</h3>
+                        <p>添加微信 amei_photo，发送你的照片和需求</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">2</div>
+                        <h3>确认需求</h3>
+                        <p>告诉阿妹尺寸、底色、数量等要求</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">3</div>
+                        <h3>快速制作</h3>
+                        <p>普通24h出图，加急当天完成</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">4</div>
+                        <h3>打包发货</h3>
+                        <p>满20元包邮，支持全国邮寄</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 新闻动态区 ========== -->
+        <section id="news" aria-label="新闻动态">
+            <div class="container">
+                <div class="section-title">
+                    <h2>新闻动态</h2>
+                    <p>最新活动、优惠信息、服务公告</p>
+                </div>
+                <div class="news-grid">
+                    <a href="news.html?id=1" class="news-card featured">
+                        <div class="news-image">
+                            <img src="https://picsum.photos/800/400?random=news1" alt="双十二优惠活动">
+                            <span class="news-badge promotion">限时优惠</span>
+                        </div>
+                        <div class="news-content">
+                            <div class="news-date">
+                                <i class="far fa-calendar-alt" aria-hidden="true"></i>
+                                2024年12月1日
+                            </div>
+                            <h3 class="news-title">双十二预热开启！证件照打印全场8折，满30包邮</h3>
+                            <p class="news-excerpt">
+                                双十二购物节即将到来！12月1日至12月12日，证件照打印享受8折优惠，订单满30元全国包邮。加急服务同步8折，当天出图不再是难题！
+                            </p>
+                            <div class="news-footer">
+                                <span class="news-tag">优惠活动</span>
+                                <span class="news-read-more">阅读全文 <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="news.html?id=2" class="news-card">
+                        <div class="news-image">
+                            <img src="https://picsum.photos/400/300?random=news2" alt="新上证件照服装">
+                            <span class="news-badge notice">服务更新</span>
+                        </div>
+                        <div class="news-content">
+                            <div class="news-date">
+                                <i class="far fa-calendar-alt" aria-hidden="true"></i>
+                                2024年11月25日
+                            </div>
+                            <h3 class="news-title">新增多款证件照正装模板，免费使用！</h3>
+                            <p class="news-excerpt">
+                                阿妹新增了10款证件照正装模板，包括白衬衫、蓝色西装等，适合各类证件照场景。模板免费使用~
+                            </p>
+                            <div class="news-footer">
+                                <span class="news-tag">服务升级</span>
+                                <span class="news-read-more">阅读全文 <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="news.html?id=3" class="news-card">
+                        <div class="news-image">
+                            <img src="https://picsum.photos/400/300?random=news3" alt="小红书粉丝福利">
+                            <span class="news-badge activity">粉丝福利</span>
+                        </div>
+                        <div class="news-content">
+                            <div class="news-date">
+                                <i class="far fa-calendar-alt" aria-hidden="true"></i>
+                                2024年11月18日
+                            </div>
+                            <h3 class="news-title">小红书粉丝突破5000！感谢一路有你</h3>
+                            <p class="news-excerpt">
+                                小红书账号粉丝已突破5000人！新关注用户首单立减5元，截图发给客服即可生效~
+                            </p>
+                            <div class="news-footer">
+                                <span class="news-tag">粉丝互动</span>
+                                <span class="news-read-more">阅读全文 <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="news.html?id=4" class="news-card">
+                        <div class="news-image">
+                            <img src="https://picsum.photos/400/300?random=news4" alt="拍摄技巧分享">
+                            <span class="news-badge tips">实用技巧</span>
+                        </div>
+                        <div class="news-content">
+                            <div class="news-date">
+                                <i class="far fa-calendar-alt" aria-hidden="true"></i>
+                                2024年11月10日
+                            </div>
+                            <h3 class="news-title">【干货分享】如何拍出好看的证件照？</h3>
+                            <p class="news-excerpt">
+                                今天分享5个拍摄证件照的小技巧，让你的照片一次过关，不用反复重拍！
+                            </p>
+                            <div class="news-footer">
+                                <span class="news-tag">教程分享</span>
+                                <span class="news-read-more">阅读全文 <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="news.html?id=5" class="news-card">
+                        <div class="news-image">
+                            <img src="https://picsum.photos/400/300?random=news5" alt="冬季优惠">
+                            <span class="news-badge promotion">季节优惠</span>
+                        </div>
+                        <div class="news-content">
+                            <div class="news-date">
+                                <i class="far fa-calendar-alt" aria-hidden="true"></i>
+                                2024年11月5日
+                            </div>
+                            <h3 class="news-title">冬季换季特惠：生活照打印买五送一</h3>
+                            <p class="news-excerpt">
+                                生活照打印买五送一，6寸/7寸/A4规格均参与活动。年底照片整理打印正当时~
+                            </p>
+                            <div class="news-footer">
+                                <span class="news-tag">优惠活动</span>
+                                <span class="news-read-more">阅读全文 <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                
+                <div style="text-align: center; margin-top: 40px;">
+                    <a href="news.html" class="btn btn-primary">
+                        <i class="fas fa-newspaper" aria-hidden="true"></i> 查看全部新闻
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 联系下单区 ========== -->
+        <section id="contact" aria-label="联系我们">
+            <div class="container">
+                <div class="section-title">
+                    <h2>立即下单</h2>
+                    <p>添加微信，快速响应</p>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>多种联系方式，总有一款适合你</h3>
+                        <p>添加微信时请备注"小红书来的"，可享受额外优惠哦~</p>
+                        <div class="contact-methods">
+                            <div class="contact-method">
+                                <i class="fab fa-weixin" aria-hidden="true"></i>
+                                <div class="method-text">
+                                    <div class="method-label">微信</div>
+                                    <div class="method-value">amei_photo</div>
+                                </div>
+                            </div>
+                            <div class="contact-method">
+                                <i class="fab fa-xianyu" aria-hidden="true"></i>
+                                <div class="method-text">
+                                    <div class="method-label">闲鱼</div>
+                                    <div class="method-value">
+                                        <a href="#" target="_blank" rel="noopener">证件照制作人阿妹</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="contact-method">
+                                <i class="fab fa-instagram" aria-hidden="true"></i>
+                                <div class="method-text">
+                                    <div class="method-label">小红书</div>
+                                    <div class="method-value">
+                                        <a href="#" target="_blank" rel="noopener">搜索：阿妹证件照</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <p style="margin-top: 20px; font-size: 0.9rem; color: var(--accent);">
+                            <i class="fas fa-heart" aria-hidden="true"></i>
+                            添加微信时备注"小红书来的"可额外优惠
+                        </p>
+                    </div>
+                    <div class="contact-qr">
+                        <h4>扫码添加阿妹微信</h4>
+                        <div class="qr-placeholder">
+                            <i class="fas fa-qrcode" aria-label="微信二维码占位符"></i>
+                        </div>
+                        <p class="tip">微信：amei_photo</p>
+                        <span class="discount">
+                            <i class="fas fa-gift" aria-hidden="true"></i>
+                            满20元包邮 · 当天出图
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 小红书引流模块 ========== -->
+        <section id="xiaohongshu" aria-label="小红书引流">
+            <div class="container">
+                <div class="section-title">
+                    <h2>关注小红书</h2>
+                    <p>更多作品案例和优惠活动</p>
+                </div>
+                <div class="xiaohongshu-content">
+                    <div class="xhs-info">
+                        <h3>小红书搜索：阿妹证件照</h3>
+                        <p>关注我不迷路！定期更新证件照拍摄技巧、精修教程、优惠活动，帮你拍出最美的证件照~</p>
+                        <ul class="xhs-features">
+                            <li>
+                                <i class="fab fa-redhat" aria-hidden="true"></i>
+                                <span>真实客户案例分享</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-percentage" aria-hidden="true"></i>
+                                <span>限时优惠活动抢先知</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-camera-retro" aria-hidden="true"></i>
+                                <span>证件照拍摄小技巧</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-magic" aria-hidden="true"></i>
+                                <span>精修前后对比图</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-comments" aria-hidden="true"></i>
+                                <span>粉丝互动答疑</span>
+                            </li>
+                        </ul>
+                        <a href="#" target="_blank" rel="noopener" class="btn btn-primary">
+                            <i class="fab fa-instagram" aria-hidden="true"></i> 立即关注
+                        </a>
+                    </div>
+                    <div class="xhs-qr">
+                        <h4>
+                            <i class="fab fa-instagram" aria-hidden="true"></i> 小红书
+                        </h4>
+                        <div class="xhs-qr-placeholder">
+                            <i class="fab fa-instagram" aria-label="小红书二维码占位符"></i>
+                        </div>
+                        <div class="xhs-handle">@阿妹证件照</div>
+                        <span class="福利">
+                            <i class="fas fa-gift" aria-hidden="true"></i>
+                            关注并截图给客服，立减3元！
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========== 页脚 ========== -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>关于阿妹</h4>
+                    <p>专业证件照/生活照打印精修，闲鱼口碑店铺，5年+从业经验，累计服务1000+客户，好评率99%。</p>
+                    <div class="footer-social">
+                        <a href="#" target="_blank" rel="noopener" aria-label="微信">
+                            <i class="fab fa-weixin"></i>
+                        </a>
+                        <a href="#" target="_blank" rel="noopener" aria-label="闲鱼">
+                            <i class="fab fa-xianyu"></i>
+                        </a>
+                        <a href="#" target="_blank" rel="noopener" aria-label="小红书">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>服务项目</h4>
+                    <ul>
+                        <li><a href="#services">证件照打印</a></li>
+                        <li><a href="#services">证件照精修</a></li>
+                        <li><a href="#services">生活照打印</a></li>
+                        <li><a href="#services">套餐优惠</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>联系方式</h4>
+                    <ul>
+                        <li><i class="fab fa-weixin" aria-hidden="true"></i> 微信：amei_photo</li>
+                        <li><i class="fab fa-xianyu" aria-hidden="true"></i> <a href="#" target="_blank" rel="noopener">闲鱼：证件照制作人阿妹</a></li>
+                        <li><i class="fab fa-instagram" aria-hidden="true"></i> <a href="#" target="_blank" rel="noopener">小红书：阿妹证件照</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="#services">服务详情</a></li>
+                        <li><a href="#portfolio">作品展示</a></li>
+                        <li><a href="#process">服务流程</a></li>
+                        <li><a href="#news">新闻动态</a></li>
+                        <li><a href="#contact">联系我们</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 阿妹证件照 · 专业接单 · 用心服务</p>
+                <p class="privacy">
+                    <i class="fas fa-lock" aria-hidden="true"></i>
+                    您的照片仅用于打印，绝不外泄
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== AI 聊天助手 ========== -->
+    <div class="ai-chat-widget" id="aiChatWidget">
+        <button class="chat-toggle-btn" id="chatToggleBtn" aria-label="打开AI助手" aria-expanded="false">
+            <i class="fas fa-comments" aria-hidden="true"></i>
+            <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <div class="chat-window" id="chatWindow" role="dialog" aria-labelledby="chatTitle">
+            <div class="chat-header">
+                <div class="chat-header-info">
+                    <i class="fas fa-robot" aria-hidden="true"></i>
+                    <div>
+                        <h4 id="chatTitle">阿妹AI助手 · 随时答疑</h4>
+                        <span>24小时在线</span>
+                    </div>
+                </div>
+                <button class="chat-minimize" id="chatMinimize" aria-label="最小化聊天窗口">
+                    <i class="fas fa-minus" aria-hidden="true"></i>
+                </button>
+            </div>
+            <div class="chat-messages" id="chatMessages" role="log" aria-live="polite"></div>
+            <div class="chat-input-area">
+                <div class="chat-input-wrapper">
+                    <input type="text" class="chat-input" id="chatInput" placeholder="输入你的问题..." aria-label="输入消息">
+                    <button class="chat-send-btn" id="chatSendBtn" aria-label="发送消息">
+                        <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                    </button>
+                </div>
+                <button class="copy-wechat-btn" id="copyWechatBtn">
+                    <i class="fas fa-copy" aria-hidden="true"></i> 复制微信号：amei_photo
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== AI 聊天机器人脚本 ========== -->
+    <script>
+        (function() {
+            'use strict';
+
+            const knowledgeBase = [
+                { keywords: ['多少钱', '价格', '收费', '便宜', '费用', '报价'], answer: '证件照打印9.9元/版（8张），含轻度精修。加急+5元。满20元包邮哦~' },
+                { keywords: ['生活照', '6寸', '7寸', 'A4', '打印'], answer: '6寸/7寸 3元/张，A4 5元/张，绒面光面任选。量大优惠可私聊微信~' },
+                { keywords: ['多久', '时间', '几天', '什么时候', '加急'], answer: '普通订单24小时内打印发货，加急订单当天出电子版~' },
+                { keywords: ['联系', '微信', '怎么加', '如何联系', '怎么找', '添加'], answer: '请添加微信号 amei_photo，或直接点击本窗口下方"复制微信号"按钮~' },
+                { keywords: ['底色', '背景', '红底', '蓝底', '白底', '换底', '服装', '衣服', '精修'], answer: '支持红蓝白底替换，轻度精修免费，复杂修图另议。具体可以发图给阿妹看看~' },
+                { keywords: ['小红书', '优惠', '活动', '折扣', '减免', '福利'], answer: '关注小红书"阿妹证件照"，截图发给微信客服立减3元！快去关注吧~' },
+                { keywords: ['邮寄', '包邮', '快递', '发货', '到货'], answer: '满20元全国包邮，默认中通/圆通快递，偏远地区除外~' },
+                { keywords: ['质量', '效果', '清晰', '好不好', '怎么样'], answer: '阿妹专注证件照5年+，采用专业打印机和原装墨水，保证清晰度和色彩还原度~' },
+                { keywords: ['退款', '退货', '重做', '不满意'], answer: '如对效果不满意，可以重做或退款，请及时联系阿妹微信 amei_photo 处理~' },
+                { keywords: ['hello', '你好', 'hi', '嗨', '在吗', '您好', 'hey'], answer: '你好！有什么关于证件照或生活照打印的问题尽管问我~' }
+            ];
+
+            function getAIResponse(userMessage) {
+                const lowerMessage = userMessage.toLowerCase();
+                for (const item of knowledgeBase) {
+                    for (const keyword of item.keywords) {
+                        if (lowerMessage.includes(keyword.toLowerCase())) {
+                            return item.answer;
+                        }
+                    }
+                }
+                return '不好意思，阿妹暂时没理解呢~ 请直接添加微信 amei_photo 人工咨询，秒回！';
+            }
+
+            const welcomeMessage = '你好，我是阿妹的AI助理~\n证件照/生活照打印问题尽管问我！';
+
+            const chatToggleBtn = document.getElementById('chatToggleBtn');
+            const chatWindow = document.getElementById('chatWindow');
+            const chatMinimize = document.getElementById('chatMinimize');
+            const chatMessages = document.getElementById('chatMessages');
+            const chatInput = document.getElementById('chatInput');
+            const chatSendBtn = document.getElementById('chatSendBtn');
+            const copyWechatBtn = document.getElementById('copyWechatBtn');
+
+            let isFirstVisit = true;
+            let isChatOpen = false;
+
+            function toggleChat() {
+                isChatOpen = !isChatOpen;
+                chatToggleBtn.classList.toggle('active', isChatOpen);
+                chatWindow.classList.toggle('open', isChatOpen);
+                chatToggleBtn.setAttribute('aria-expanded', isChatOpen);
+                
+                if (isChatOpen && isFirstVisit) {
+                    isFirstVisit = false;
+                    setTimeout(() => addBotMessage(welcomeMessage), 500);
+                }
+            }
+
+            function addBotMessage(message) {
+                const messageDiv = document.createElement('div');
+                messageDiv.className = 'message bot';
+                messageDiv.innerHTML = '<div class="message-avatar"><i class="fas fa-robot"></i></div><div class="message-content">' + message.replace(/\n/g, '<br>') + '</div>';
+                chatMessages.appendChild(messageDiv);
+                chatMessages.scrollTop = chatMessages.scrollHeight;
+            }
+
+            function addUserMessage(message) {
+                const messageDiv = document.createElement('div');
+                messageDiv.className = 'message user';
+                messageDiv.innerHTML = '<div class="message-content">' + message + '</div><div class="message-avatar"><i class="fas fa-user"></i></div>';
+                chatMessages.appendChild(messageDiv);
+                chatMessages.scrollTop = chatMessages.scrollHeight;
+            }
+
+            function showTypingIndicator() {
+                const typingDiv = document.createElement('div');
+                typingDiv.className = 'message bot';
+                typingDiv.id = 'typingIndicator';
+                typingDiv.innerHTML = '<div class="message-avatar"><i class="fas fa-robot"></i></div><div class="typing-indicator"><span></span><span></span><span></span></div>';
+                chatMessages.appendChild(typingDiv);
+                chatMessages.scrollTop = chatMessages.scrollHeight;
+            }
+
+            function hideTypingIndicator() {
+                const typingDiv = document.getElementById('typingIndicator');
+                if (typingDiv) typingDiv.remove();
+            }
+
+            function handleSendMessage() {
+                const message = chatInput.value.trim();
+                if (!message) return;
+
+                addUserMessage(message);
+                chatInput.value = '';
+                showTypingIndicator();
+
+                setTimeout(() => {
+                    hideTypingIndicator();
+                    addBotMessage(getAIResponse(message));
+                }, 800);
+            }
+
+            function copyWechat() {
+                navigator.clipboard ? navigator.clipboard.writeText('amei_photo').then(showCopySuccess) : fallbackCopy('amei_photo');
+            }
+
+            function fallbackCopy(text) {
+                const textArea = document.createElement('textarea');
+                textArea.value = text;
+                textArea.style.position = 'fixed';
+                textArea.style.left = '-9999px';
+                document.body.appendChild(textArea);
+                textArea.select();
+                try { document.execCommand('copy'); showCopySuccess(); } catch (err) { alert('复制失败，请手动复制微信号：amei_photo'); }
+                document.body.removeChild(textArea);
+            }
+
+            function showCopySuccess() {
+                const successDiv = document.createElement('div');
+                successDiv.className = 'copy-success';
+                successDiv.textContent = '✓ 微信号 amei_photo 已复制，去微信添加吧！';
+                document.body.appendChild(successDiv);
+                setTimeout(() => successDiv.remove(), 2500);
+            }
+
+            chatToggleBtn.addEventListener('click', toggleChat);
+            chatMinimize.addEventListener('click', toggleChat);
+            chatSendBtn.addEventListener('click', handleSendMessage);
+            chatInput.addEventListener('keypress', (e) => { if (e.key === 'Enter') handleSendMessage(); });
+            copyWechatBtn.addEventListener('click', copyWechat);
+
+            const menuToggle = document.querySelector('.menu-toggle');
+            const navLinks = document.querySelector('.nav-links');
+            if (menuToggle && navLinks) {
+                menuToggle.addEventListener('click', () => {
+                    navLinks.classList.toggle('active');
+                    menuToggle.setAttribute('aria-expanded', navLinks.classList.contains('active'));
+                });
+                navLinks.querySelectorAll('a').forEach(link => {
+                    link.addEventListener('click', () => {
+                        navLinks.classList.remove('active');
+                        menuToggle.setAttribute('aria-expanded', 'false');
+                    });
+                });
+            }
+
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        const headerOffset = 80;
+                        const elementPosition = target.getBoundingClientRect().top;
+                        const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+                        window.scrollTo({ top: offsetPosition, behavior: 'smooth' });
+                    }
+                });
+            });
+        })();
+    </script>
+</body>
+</html>
